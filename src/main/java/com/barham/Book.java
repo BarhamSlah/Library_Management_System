@@ -8,12 +8,12 @@ public class Book {
     private String isbn;
     private boolean isAvailable;
 
-    public Book(int id, String title, String author, String isbn, boolean isAvailable) {
+    public Book(int id, String title, String author, String isbn) {
         this.id = id;
         this.title = title;
         this.author = author;
         this.isbn = isbn;
-        this.isAvailable = isAvailable;
+        this.isAvailable = true;
     }
 
     public int getId() {
