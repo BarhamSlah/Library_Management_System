@@ -1,9 +1,10 @@
 import com.barham.Book;
+import com.barham.Member;
 
 void main(){
 
     ArrayList<Book> books = new ArrayList<>();
-
+    ArrayList<Member> members = new ArrayList<>();
 
     Book book1 = new Book(1, "Clean Code", "Robert C. Martin", "9780132350884");
     Book book2 = new Book(2, "Effective Java", "Joshua Bloch", "9780134685991");
@@ -11,6 +12,11 @@ void main(){
     Book book4 = new Book(4, "Head First Java", "Kathy Sierra", "9781491910771");
     Book book5 = new Book(5, "Java: The Complete Reference", "Herbert Schildt", "9781260440232");
 
+    Member member1 = new Member(1, "Barham", "07701234567", "barham@gmail.com");
+    Member member2 = new Member(2, "Ahmed", "07711234567", "ahmed@gmail.com");
+    Member member3 = new Member(3, "Sara", "07501234567", "sara@gmail.com");
+    Member member4 = new Member(4, "Dilan", "07721234567", "dilan@gmail.com");
+    Member member5 = new Member(5, "Karwan", "07511234567", "karwan@gmail.com");
 
 
 }
