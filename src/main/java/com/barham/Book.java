@@ -45,6 +45,14 @@ public class Book {
         }
     }
 
+    public void returnBook() {
+        if (!isAvailable) {
+            isAvailable = true;
+            System.out.println("Book returned successfully.");
+        } else {
+            System.out.println("This book is already available.");
+        }
+    }
 
 }
 
