@@ -12,7 +12,11 @@ void main(){
     Book book4 = new Book(4, "Head First Java", "Kathy Sierra", "9781491910771");
     Book book5 = new Book(5, "Java: The Complete Reference", "Herbert Schildt", "9781260440232");
 
-
+    books.add(book1);
+    books.add(book2);
+    books.add(book3);
+    books.add(book4);
+    books.add(book5);
 
     Member member1 = new Member(1, "Barham", "07701234567", "barham@gmail.com");
     Member member2 = new Member(2, "Ahmed", "07711234567", "ahmed@gmail.com");
@@ -20,6 +24,9 @@ void main(){
     Member member4 = new Member(4, "Dilan", "07721234567", "dilan@gmail.com");
     Member member5 = new Member(5, "Karwan", "07511234567", "karwan@gmail.com");
 
+
+
+    displayBooks(books);
 
 }
 
