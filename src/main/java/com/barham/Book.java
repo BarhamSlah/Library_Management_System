@@ -36,5 +36,15 @@ public class Book {
         return isAvailable;
     }
 
+    public void borrowBook() {
+        if (isAvailable) {
+            isAvailable = false;
+            System.out.println("Book borrowed successfully.");
+        } else {
+            System.out.println("This book is already borrowed.");
+        }
+    }
+
+
 }
 
