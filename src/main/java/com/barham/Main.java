@@ -24,7 +24,11 @@ void main(){
     Member member4 = new Member(4, "Dilan", "07721234567", "dilan@gmail.com");
     Member member5 = new Member(5, "Karwan", "07511234567", "karwan@gmail.com");
 
-
+    members.add(member1);
+    members.add(member2);
+    members.add(member3);
+    members.add(member4);
+    members.add(member5);
 
     displayBooks(books);
 
@@ -45,3 +49,6 @@ public void displayBooks(ArrayList<Book> books ){
     }
 
 }
+
+
+
