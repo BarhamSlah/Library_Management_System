@@ -2,19 +2,19 @@ package com.barham;
 
 public class Member {
 
-    private String id;
+    private int id;
     private String name;
     private String phone;
     private String email;
 
-    public Member(String id, String name, String phone, String email) {
+    public Member(int id, String name, String phone, String email) {
         this.id = id;
         this.name = name;
         this.phone = phone;
         this.email = email;
     }
 
-    public String getId() {
+    public int getId() {
         return id;
     }
 
