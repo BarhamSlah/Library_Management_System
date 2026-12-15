@@ -32,7 +32,7 @@ void main(){
 
     displayBooks(books);
     displayMember(members);
-
+    searchBook(books);
 }
 
 public void displayBooks(ArrayList<Book> books ){
@@ -62,6 +62,33 @@ public void displayMember(ArrayList<Member> members){
         System.out.println("Phone:      " + member.getPhone());
         System.out.println("Email:      " + member.getEmail());
         System.out.println("--------------------------------");
+    }
+
+}
+
+public void searchBook(ArrayList<Book> books){
+
+
+    int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
+
+    boolean found = false;
+
+        for (Book book : books) {
+            if (bookId == book.getId()) {
+                System.out.println("The book was found");
+                System.out.println("ID:         " + book.getId());
+                System.out.println("Title:      " + book.getTitle());
+                System.out.println("Author:     " + book.getAuthor());
+                System.out.println("ISBN:       " + book.getIsbn());
+                System.out.println("Available:  " + book.isAvailable());
+                found = true;
+                break;
+            }
+
+        }
+
+    if(!found){
+        System.out.println("The book was not found");
     }
 
 }
