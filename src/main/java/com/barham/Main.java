@@ -30,7 +30,7 @@ void main(){
     members.add(member4);
     members.add(member5);
 
-updateMember(members);
+deleteMember(members);
 
 }
 
@@ -172,5 +172,26 @@ break;
 if(!memberFound){
   IO.println("Member not found \nYou cannot update member's info");
 }
+
+}
+
+public void deleteMember(ArrayList<Member> members){
+
+    int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
+
+    boolean foundMember = false;
+
+    for(Member member : members){
+        if(memberId == member.getId()){
+            members.remove(member);
+            IO.println("Member was deleted successfully");
+            foundMember = true;
+            break;
+        }
+    }
+
+    if(!foundMember){
+      IO.println("Member was not found\nYou can not delete member");
+    }
 
 }
