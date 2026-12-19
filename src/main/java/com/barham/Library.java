@@ -31,4 +31,32 @@ public class Library {
 
     }
 
+
+    public void searchBookByTitle(ArrayList<Book> books){
+
+       String bookTitle = IO.readln("Book's title: ");
+
+       boolean foundId = false;
+
+        for (Book book : books) {
+            if (bookTitle.equalsIgnoreCase(book.getTitle())) {
+                System.out.println("The book was found");
+                System.out.println("ID:         " + book.getId());
+                System.out.println("Title:      " + book.getTitle());
+                System.out.println("Author:     " + book.getAuthor());
+                System.out.println("ISBN:       " + book.getIsbn());
+                System.out.println("Available:  " + book.isAvailable());
+                foundId = true;
+                break;
+            }
+
+        }
+
+        if(!foundId){
+            System.out.println("The book was not found");
+        }
+
+    }
+
+
 }
