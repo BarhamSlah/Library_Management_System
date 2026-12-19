@@ -33,6 +33,7 @@ void main(){
     displayBooks(books);
     displayMember(members);
     searchBook(books);
+    searchMembersByName(members);
 }
 
 public void displayBooks(ArrayList<Book> books ){
@@ -71,7 +72,7 @@ public void searchBook(ArrayList<Book> books){
 
     int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
 
-    boolean found = false;
+    boolean foundId = false;
 
         for (Book book : books) {
             if (bookId == book.getId()) {
@@ -81,14 +82,42 @@ public void searchBook(ArrayList<Book> books){
                 System.out.println("Author:     " + book.getAuthor());
                 System.out.println("ISBN:       " + book.getIsbn());
                 System.out.println("Available:  " + book.isAvailable());
-                found = true;
+                foundId = true;
                 break;
             }
 
         }
 
-    if(!found){
+    if(!foundId){
         System.out.println("The book was not found");
+    }
+
+}
+
+public void searchMembersByName(ArrayList<Member> members) {
+
+    String name = IO.readln("Write name that you search for ");
+
+    boolean foundName = false;
+
+    for (Member member : members) {
+        if (name.equalsIgnoreCase(member.getName())) {
+            IO.println("----------------------------------------");
+            IO.println("             MEMBER FOUND               ");
+            IO.println("----------------------------------------");
+            IO.println("Member ID:    " + member.getId());
+            IO.println("Name:         " + member.getName());
+            IO.println("Email:        " + member.getEmail());
+            IO.println("Phone:        " + member.getPhone());
+            IO.println("----------------------------------------");
+foundName = true;
+break;
+        }
+
+    }
+
+    if(!foundName){
+        IO.println("Member was not found");
     }
 
 }
