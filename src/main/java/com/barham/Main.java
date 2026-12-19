@@ -65,7 +65,7 @@ public void displayMember(ArrayList<Member> members){
 
 }
 
-public void searchBook(ArrayList<Book> books){
+public void searchBookByID(ArrayList<Book> books){
 
 
     int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
