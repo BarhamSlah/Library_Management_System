@@ -65,32 +65,6 @@ public void displayMember(ArrayList<Member> members){
 
 }
 
-public void searchBookByID(ArrayList<Book> books){
-
-
-    int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
-
-    boolean foundId = false;
-
-        for (Book book : books) {
-            if (bookId == book.getId()) {
-                System.out.println("The book was found");
-                System.out.println("ID:         " + book.getId());
-                System.out.println("Title:      " + book.getTitle());
-                System.out.println("Author:     " + book.getAuthor());
-                System.out.println("ISBN:       " + book.getIsbn());
-                System.out.println("Available:  " + book.isAvailable());
-                foundId = true;
-                break;
-            }
-
-        }
-
-    if(!foundId){
-        System.out.println("The book was not found");
-    }
-
-}
 
 public void searchMembersByName(ArrayList<Member> members) {
 
