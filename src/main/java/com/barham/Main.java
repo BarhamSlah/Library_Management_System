@@ -30,11 +30,8 @@ void main(){
     members.add(member4);
     members.add(member5);
 
-    displayBooks(books);
-    displayMember(members);
-    searchBook(books);
-    searchMembersByName(members);
-    searchMembersById(members);
+updateMember(members);
+
 }
 
 public void displayBooks(ArrayList<Book> books ){
@@ -149,5 +146,31 @@ public void searchMembersById(ArrayList<Member> members) {
     if(!foundID){
         IO.println("Member was not found");
     }
+
+}
+
+public void updateMember(ArrayList<Member> members){
+
+    int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
+
+    boolean memberFound = false;
+
+    for(Member member : members){
+      if(memberId == member.getId()){
+String phoneNumber = IO.readln("Enter new number phone: ");
+member.setPhone(phoneNumber);
+String email = IO.readln("Enter new email: ");
+member.setEmail(email);
+IO.println("Email:        " + member.getEmail());
+IO.println("Phone:        " + member.getPhone());
+IO.println("Info was updateded successfully");
+memberFound = true;
+break;
+      }
+    }
+
+if(!memberFound){
+  IO.println("Member not found \nYou cannot update member's info");
+}
 
 }
