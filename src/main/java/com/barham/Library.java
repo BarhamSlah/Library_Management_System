@@ -17,7 +17,7 @@ public class Library {
                 System.out.println("ID:         " + book.getId());
                 System.out.println("Title:      " + book.getTitle());
                 System.out.println("Author:     " + book.getAuthor());
-                System.out.println("ISBN:       " + book.getIsbn());
+                System.out.println("ISBN:       " + book.getISBN());
                 System.out.println("Available:  " + book.isAvailable());
                 foundId = true;
                 break;
@@ -44,7 +44,7 @@ public class Library {
                 System.out.println("ID:         " + book.getId());
                 System.out.println("Title:      " + book.getTitle());
                 System.out.println("Author:     " + book.getAuthor());
-                System.out.println("ISBN:       " + book.getIsbn());
+                System.out.println("ISBN:       " + book.getISBN());
                 System.out.println("Available:  " + book.isAvailable());
                 foundBook = true;
             }
@@ -79,5 +79,32 @@ public class Library {
 
     }
 
+    public void updateBookByID(ArrayList<Book> books){
+
+        boolean foundBook = false;
+        int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
+
+        for(Book book : books){
+            if(bookId == book.getId()){
+            IO.println("Book was found ");
+            String bookTitle = IO.readln("Enter book's title ");
+            String bookAuthor = IO.readln("Enter book's author ");
+            String bookISBN = IO.readln("Enter book's ISBN ");
+            book.setTitle(bookTitle);
+            book.setAuthor(bookAuthor);
+            book.setISBN(bookISBN);
+            IO.println("Updated book information:");
+            IO.println("Title: " + book.getTitle());
+            IO.println("Author: " + book.getAuthor());
+            IO.println("ISBN: " + book.getISBN());
+            foundBook = true;
+            break;
+            }
+        }
+
+        if(!foundBook){
+            IO.println("Book was not found\nYou can not update book's info");
+        }
+    }
 
 }
