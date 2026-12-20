@@ -1,8 +1,9 @@
 import com.barham.Book;
+import com.barham.Library;
 import com.barham.Member;
 
 void main(){
-
+    Library library = new Library();
     ArrayList<Book> books = new ArrayList<>();
     ArrayList<Member> members = new ArrayList<>();
 
@@ -30,25 +31,10 @@ void main(){
     members.add(member4);
     members.add(member5);
 
-deleteMember(members);
+library.displayBooks(books);
 
 }
 
-public void displayBooks(ArrayList<Book> books ){
-
-    for (Book book : books ){
-        System.out.println("--------------------------------");
-        System.out.println("           BOOK DETAILS         ");
-        System.out.println("--------------------------------");
-        System.out.println("ID:         " + book.getId());
-        System.out.println("Title:      " + book.getTitle());
-        System.out.println("Author:     " + book.getAuthor());
-        System.out.println("ISBN:       " + book.getIsbn());
-        System.out.println("Available:  " + book.isAvailable());
-        System.out.println("--------------------------------");
-    }
-
-}
 
 public void displayMember(ArrayList<Member> members){
 
