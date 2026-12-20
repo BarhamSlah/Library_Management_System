@@ -58,5 +58,26 @@ public class Library {
     }
 
 
+    public void deleteBookByID(ArrayList<Book> books){
+
+        int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
+
+        boolean foundBook = false;
+
+        for(Book book : books){
+            if(bookId == book.getId()){
+                books.remove(book);
+                IO.println("Book was deleted successfully");
+                foundBook = true;
+                break;
+            }
+        }
+
+        if(!foundBook){
+            IO.println("Book was not found\nYou can not delete book");
+        }
+
+    }
+
 
 }
