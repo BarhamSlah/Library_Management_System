@@ -28,8 +28,20 @@ public class Book {
         return author;
     }
 
-    public String getIsbn() {
+    public String getISBN() {
         return isbn;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public void setAuthor(String author) {
+        this.author = author;
+    }
+
+    public void setISBN(String isbn) {
+        this.isbn = isbn;
     }
 
     public boolean isAvailable() {
