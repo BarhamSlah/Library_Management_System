@@ -107,4 +107,21 @@ public class Library {
         }
     }
 
+
+    public void displayBooks(ArrayList<Book> books ){
+
+        for (Book book : books ){
+            System.out.println("--------------------------------");
+            System.out.println("           BOOK DETAILS         ");
+            System.out.println("--------------------------------");
+            System.out.println("ID:         " + book.getId());
+            System.out.println("Title:      " + book.getTitle());
+            System.out.println("Author:     " + book.getAuthor());
+            System.out.println("ISBN:       " + book.getISBN());
+            System.out.println("Available:  " + book.isAvailable());
+            System.out.println("--------------------------------");
+        }
+
+    }
+
 }
