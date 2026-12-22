@@ -31,23 +31,7 @@ void main(){
     members.add(member4);
     members.add(member5);
 
-library.displayBooks(books);
 
-}
-
-
-public void displayMember(ArrayList<Member> members){
-
-    for(Member member : members){
-        System.out.println("--------------------------------");
-        System.out.println("         MEMBER DETAILS         ");
-        System.out.println("--------------------------------");
-        System.out.println("ID:         " + member.getId());
-        System.out.println("Name:       " + member.getName());
-        System.out.println("Phone:      " + member.getPhone());
-        System.out.println("Email:      " + member.getEmail());
-        System.out.println("--------------------------------");
-    }
 
 }
 
