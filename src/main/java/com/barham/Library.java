@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class Library {
 
 
-    public void searchBookByID(ArrayList<Book> books){
+    public void searchBookById(ArrayList<Book> books){
 
 
         int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
@@ -33,7 +33,7 @@ public class Library {
     }
 
 
-    public void searchBookByTitle(ArrayList<Book> books){
+    public void searchBooksByTitle(ArrayList<Book> books){
 
        String bookTitle = IO.readln("Book's title: ");
 
@@ -59,7 +59,7 @@ public class Library {
     }
 
 
-    public void deleteBookByID(ArrayList<Book> books){
+    public void deleteBookById(ArrayList<Book> books){
 
         int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
 
@@ -75,12 +75,12 @@ public class Library {
         }
 
         if(!foundBook){
-            IO.println("Book was not found\nYou can not delete book");
+            IO.println("Book was not found\\nYou can not delete book");
         }
 
     }
 
-    public void updateBookByID(ArrayList<Book> books){
+    public void updateBookById(ArrayList<Book> books){
 
         boolean foundBook = false;
         int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
@@ -104,7 +104,7 @@ public class Library {
         }
 
         if(!foundBook){
-            IO.println("Book was not found\nYou can not update book's info");
+            IO.println("Book was not found\\nYou can not update book's info");
         }
     }
 
@@ -125,7 +125,7 @@ public class Library {
 
     }
 
-    public void displayMember(ArrayList<Member> members){
+    public void displayMembers(ArrayList<Member> members){
 
         for(Member member : members){
             System.out.println("--------------------------------");
@@ -169,7 +169,7 @@ public class Library {
     }
 
 
-    public void searchMembersById(ArrayList<Member> members) {
+    public void searchMemberById(ArrayList<Member> members) {
 
         int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
 
@@ -198,7 +198,7 @@ public class Library {
     }
 
 
-    public void updateMember(ArrayList<Member> members){
+    public void updateMemberById(ArrayList<Member> members){
 
         int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
 
@@ -219,13 +219,13 @@ public class Library {
         }
 
         if(!memberFound){
-            IO.println("Member not found \nYou cannot update member's info");
+            IO.println("Member not found \\nYou cannot update member's info");
         }
 
     }
 
 
-    public void deleteMember(ArrayList<Member> members){
+    public void deleteMemberById(ArrayList<Member> members){
 
         int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
 
@@ -241,7 +241,7 @@ public class Library {
         }
 
         if(!foundMember){
-            IO.println("Member was not found\nYou can not delete member");
+            IO.println("Member was not found\\nYou can not delete member");
         }
 
     }
