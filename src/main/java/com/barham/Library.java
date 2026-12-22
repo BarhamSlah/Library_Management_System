@@ -75,7 +75,7 @@ public class Library {
         }
 
         if(!foundBook){
-            IO.println("Book was not found\\nYou can not delete book");
+            IO.println("Book was not found\nYou can not delete book");
         }
 
     }
@@ -104,7 +104,7 @@ public class Library {
         }
 
         if(!foundBook){
-            IO.println("Book was not found\\nYou can not update book's info");
+            IO.println("Book was not found\nYou can not update book's info");
         }
     }
 
@@ -219,7 +219,7 @@ public class Library {
         }
 
         if(!memberFound){
-            IO.println("Member not found \\nYou cannot update member's info");
+            IO.println("Member not found \nYou cannot update member's info");
         }
 
     }
@@ -241,7 +241,7 @@ public class Library {
         }
 
         if(!foundMember){
-            IO.println("Member was not found\\nYou can not delete member");
+            IO.println("Member was not found\nYou can not delete member");
         }
 
     }
