@@ -198,4 +198,31 @@ public class Library {
     }
 
 
+    public void updateMember(ArrayList<Member> members){
+
+        int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
+
+        boolean memberFound = false;
+
+        for(Member member : members){
+            if(memberId == member.getId()){
+                String phoneNumber = IO.readln("Enter new number phone: ");
+                member.setPhone(phoneNumber);
+                String email = IO.readln("Enter new email: ");
+                member.setEmail(email);
+                IO.println("Email:        " + member.getEmail());
+                IO.println("Phone:        " + member.getPhone());
+                IO.println("Info was updateded successfully");
+                memberFound = true;
+                break;
+            }
+        }
+
+        if(!memberFound){
+            IO.println("Member not found \nYou cannot update member's info");
+        }
+
+    }
+
+
 }
