@@ -4,6 +4,19 @@ import java.util.ArrayList;
 
 public class Library {
 
+    public void displayBooks(ArrayList<Book> books) {
+
+        for (Book book : books) {
+            System.out.println("-------------------------");
+            System.out.println("ID: " + book.getId());
+            System.out.println("Title: " + book.getTitle());
+            System.out.println("Author: " + book.getAuthor());
+            System.out.println("ISBN: " + book.getISBN());
+            System.out.println("Available: " + book.isAvailable());
+        }
+
+        System.out.println("-------------------------");
+    }
 
     public void searchBookById(ArrayList<Book> books){
 
@@ -59,27 +72,6 @@ public class Library {
     }
 
 
-    public void deleteBookById(ArrayList<Book> books){
-
-        int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
-
-        boolean foundBook = false;
-
-        for(Book book : books){
-            if(bookId == book.getId()){
-                books.remove(book);
-                IO.println("Book was deleted successfully");
-                foundBook = true;
-                break;
-            }
-        }
-
-        if(!foundBook){
-            IO.println("Book was not found\nYou can not delete book");
-        }
-
-    }
-
     public void updateBookById(ArrayList<Book> books){
 
         boolean foundBook = false;
@@ -109,18 +101,23 @@ public class Library {
     }
 
 
-    public void displayBooks(ArrayList<Book> books ){
+    public void deleteBookById(ArrayList<Book> books){
 
-        for (Book book : books ){
-            System.out.println("--------------------------------");
-            System.out.println("           BOOK DETAILS         ");
-            System.out.println("--------------------------------");
-            System.out.println("ID:         " + book.getId());
-            System.out.println("Title:      " + book.getTitle());
-            System.out.println("Author:     " + book.getAuthor());
-            System.out.println("ISBN:       " + book.getISBN());
-            System.out.println("Available:  " + book.isAvailable());
-            System.out.println("--------------------------------");
+        int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
+
+        boolean foundBook = false;
+
+        for(Book book : books){
+            if(bookId == book.getId()){
+                books.remove(book);
+                IO.println("Book was deleted successfully");
+                foundBook = true;
+                break;
+            }
+        }
+
+        if(!foundBook){
+            IO.println("Book was not found\nYou can not delete book");
         }
 
     }
@@ -139,6 +136,7 @@ public class Library {
         }
 
     }
+
 
     public void searchMembersByName(ArrayList<Member> members) {
 
