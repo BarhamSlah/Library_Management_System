@@ -168,4 +168,34 @@ public class Library {
 
     }
 
+
+    public void searchMembersById(ArrayList<Member> members) {
+
+        int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
+
+        boolean foundID = false;
+
+        for (Member member : members) {
+            if (memberId == member.getId()) {
+                IO.println("----------------------------------------");
+                IO.println("             MEMBER FOUND               ");
+                IO.println("----------------------------------------");
+                IO.println("Member ID:    " + member.getId());
+                IO.println("Name:         " + member.getName());
+                IO.println("Email:        " + member.getEmail());
+                IO.println("Phone:        " + member.getPhone());
+                IO.println("----------------------------------------");
+                foundID = true;
+                break;
+            }
+
+        }
+
+        if(!foundID){
+            IO.println("Member was not found");
+        }
+
+    }
+
+
 }
