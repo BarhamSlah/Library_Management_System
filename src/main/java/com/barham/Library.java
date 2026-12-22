@@ -4,6 +4,36 @@ import java.util.ArrayList;
 
 public class Library {
 
+        public void addBook(ArrayList<Book> books) {
+
+        String bookTitle = IO.readln("Enter book's title ");
+        String bookAuthor = IO.readln("Enter book's author ");
+        String bookIsbn = IO.readln("Enter book's ISBN ");
+
+        int lastBookId = 0;
+
+        for (Book book : books) {
+            if (book.getId() > lastBookId) {
+                lastBookId = book.getId();
+            }
+
+            if(bookIsbn.equalsIgnoreCase(book.getISBN())){
+                IO.println("A book with this ISBN already exists. Please enter a different ISBN.");
+                return;
+
+            }
+
+
+        }
+
+        lastBookId++;
+
+        Book book = new Book(lastBookId, bookTitle, bookAuthor, bookIsbn);
+        books.add(book);
+
+
+
+    }
 
     public void displayBooks(ArrayList<Book> books) {
 
