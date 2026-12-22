@@ -4,6 +4,7 @@ import java.util.ArrayList;
 
 public class Library {
 
+
     public void displayBooks(ArrayList<Book> books) {
 
         for (Book book : books) {
@@ -121,6 +122,32 @@ public class Library {
         }
 
     }
+
+    public void addMember(ArrayList<Member> members){
+
+        int lastMemberId = 0;
+
+        for (Member member : members) {
+            if (member.getId() > lastMemberId) {
+                lastMemberId = member.getId();
+            }
+        }
+        int id = 1;
+        id += lastMemberId;
+
+        String memberName = IO.readln("Enter member's name ");
+
+        String memberPhone = IO.readln("Enter member's phone: ");
+
+        String memberEmail = IO.readln("Enter member's email: ");
+
+
+        Member member = new Member(id , memberName , memberPhone , memberEmail);
+        members.add(member);
+
+
+    }
+
 
     public void displayMembers(ArrayList<Member> members){
 
