@@ -36,35 +36,6 @@ void main(){
 }
 
 
-public void searchMembersByName(ArrayList<Member> members) {
-
-    String name = IO.readln("Write name that you search for ");
-
-    boolean foundName = false;
-
-    for (Member member : members) {
-        if (name.equalsIgnoreCase(member.getName())) {
-            IO.println("----------------------------------------");
-            IO.println("             MEMBER FOUND               ");
-            IO.println("----------------------------------------");
-            IO.println("Member ID:    " + member.getId());
-            IO.println("Name:         " + member.getName());
-            IO.println("Email:        " + member.getEmail());
-            IO.println("Phone:        " + member.getPhone());
-            IO.println("----------------------------------------");
-foundName = true;
-break;
-        }
-
-    }
-
-    if(!foundName){
-        IO.println("Member was not found");
-    }
-
-}
-
-
 public void searchMembersById(ArrayList<Member> members) {
 
     int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
