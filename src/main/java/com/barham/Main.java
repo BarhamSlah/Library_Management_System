@@ -1,9 +1,9 @@
 import com.barham.Book;
-import com.barham.Library;
 import com.barham.Member;
+import com.barham.Menu;
 
 void main(){
-    Library library = new Library();
+    Menu menu = new Menu();
     ArrayList<Book> books = new ArrayList<>();
     ArrayList<Member> members = new ArrayList<>();
 
@@ -31,6 +31,7 @@ void main(){
     members.add(member4);
     members.add(member5);
 
+menu.displayMenu(books , members);
 
 }
 
