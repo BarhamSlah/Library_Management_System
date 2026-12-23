@@ -3,7 +3,7 @@ package com.barham;
 import java.util.ArrayList;
 
 public class Library {
-    
+
     // We initialize these variables to 5 because we have already created five objects manually.
     private int nextMemberId = 5;
     private int nextBookId = 5;
@@ -156,7 +156,7 @@ public class Library {
 
     }
 
-    public int generateMemberId() {
+    private int generateMemberId() {
         return ++nextMemberId;
     }
 
