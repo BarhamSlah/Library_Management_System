@@ -2,15 +2,15 @@ package com.barham;
 
 public class Book {
 
-    private static int nextId = 0;
+
     private int id;
     private String title;
     private String author;
     private String isbn;
     private boolean isAvailable;
 
-    public Book(int nextId, String title, String author, String isbn) {
-        this.id = nextId++;
+    public Book(int id, String title, String author, String isbn) {
+        this.id = id;
         this.title = title;
         this.author = author;
         this.isbn = isbn;

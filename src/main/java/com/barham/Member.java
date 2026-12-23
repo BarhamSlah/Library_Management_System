@@ -2,14 +2,13 @@ package com.barham;
 
 public class Member {
 
-    private static int nextId = 0;
     private int id;
     private String name;
     private String phone;
     private String email;
 
-    public Member(int nextId, String name, String phone, String email) {
-        this.id = nextId++;
+    public Member(int id, String name, String phone, String email) {
+        this.id = id;
         this.name = name;
         this.phone = phone;
         this.email = email;
