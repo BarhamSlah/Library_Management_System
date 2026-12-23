@@ -3,19 +3,25 @@ package com.barham;
 import java.util.ArrayList;
 
 public class Library {
+    
+    // We initialize these variables to 5 because we have already created five objects manually.
+    private int nextMemberId = 5;
+    private int nextBookId = 5;
 
-        public void addBook(ArrayList<Book> books) {
+    private  int generateBookId() {
+        return ++nextBookId;
+    }
+
+    public void addBook(ArrayList<Book> books) {
 
         String bookTitle = IO.readln("Enter book's title ");
         String bookAuthor = IO.readln("Enter book's author ");
         String bookIsbn = IO.readln("Enter book's ISBN ");
 
-        int lastBookId = 0;
+            int id = generateBookId();
 
         for (Book book : books) {
-            if (book.getId() > lastBookId) {
-                lastBookId = book.getId();
-            }
+
 
             if(bookIsbn.equalsIgnoreCase(book.getISBN())){
                 IO.println("A book with this ISBN already exists. Please enter a different ISBN.");
@@ -26,9 +32,9 @@ public class Library {
 
         }
 
-        lastBookId++;
 
-        Book book = new Book(lastBookId, bookTitle, bookAuthor, bookIsbn);
+
+        Book book = new Book(id, bookTitle, bookAuthor, bookIsbn);
         books.add(book);
 
 
@@ -76,7 +82,6 @@ public class Library {
 
     }
 
-
     public void searchBooksByTitle(ArrayList<Book> books){
 
        String bookTitle = IO.readln("Book's title: ");
@@ -101,7 +106,6 @@ public class Library {
         }
 
     }
-
 
     public void updateBookById(ArrayList<Book> books){
 
@@ -131,7 +135,6 @@ public class Library {
         }
     }
 
-
     public void deleteBookById(ArrayList<Book> books){
 
         int bookId = Integer.parseInt(IO.readln("Enter book ID: "));
@@ -153,17 +156,13 @@ public class Library {
 
     }
 
+    public int generateMemberId() {
+        return ++nextMemberId;
+    }
+
     public void addMember(ArrayList<Member> members){
 
-        int lastMemberId = 0;
-
-        for (Member member : members) {
-            if (member.getId() > lastMemberId) {
-                lastMemberId = member.getId();
-            }
-        }
-        int id = 1;
-        id += lastMemberId;
+        int id = generateMemberId();
 
         String memberName = IO.readln("Enter member's name ");
 
@@ -171,13 +170,10 @@ public class Library {
 
         String memberEmail = IO.readln("Enter member's email: ");
 
-
         Member member = new Member(id , memberName , memberPhone , memberEmail);
         members.add(member);
 
-
     }
-
 
     public void displayMembers(ArrayList<Member> members){
 
@@ -193,7 +189,6 @@ public class Library {
         }
 
     }
-
 
     public void searchMembersByName(ArrayList<Member> members) {
 
@@ -223,7 +218,6 @@ public class Library {
 
     }
 
-
     public void searchMemberById(ArrayList<Member> members) {
 
         int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
@@ -252,7 +246,6 @@ public class Library {
 
     }
 
-
     public void updateMemberById(ArrayList<Member> members){
 
         int memberId = Integer.parseInt(IO.readln("Enter member ID: "));
@@ -278,7 +271,6 @@ public class Library {
         }
 
     }
-
 
     public void deleteMemberById(ArrayList<Member> members){
 
